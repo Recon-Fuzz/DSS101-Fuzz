@@ -1,0 +1,68 @@
+{
+  "out/Oracle.sol/Oracle.json": {
+    "enabled": true,
+    "functions": [],
+    "separated": true
+  },
+  "out/Pool.sol/Pool.json": {
+    "enabled": true,
+    "functions": [
+      {
+        "signature": "approve(address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "burn(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "claimFees()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "initialize(address,address,bool)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "mint(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "permit(address,address,uint256,uint256,uint8,bytes32,bytes32)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "skim(address)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "swap(uint256,uint256,address,bytes)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "sync()",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "transfer(address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      },
+      {
+        "signature": "transferFrom(address,address,uint256)",
+        "actor": "actor",
+        "mode": "normal"
+      }
+    ],
+    "separated": true
+  }
+}
